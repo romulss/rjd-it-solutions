@@ -1,4 +1,4 @@
-import { ArrowRight, BarChart2, Brain } from "lucide-react";
+import { ArrowRight, BarChart2, Brain, Database } from "lucide-react";
 import Link from "next/link";
 
 const projects = [
@@ -21,6 +21,16 @@ const projects = [
     tags: ["Power BI", "Tableau", "Pipeline Analytics", "AI Insights"],
     icons: [BarChart2, Brain],
     accent: "teal",
+  },
+  {
+    slug: "regeneron-pharmaceuticals",
+    company: "Regeneron Pharmaceuticals",
+    category: "Portfolio Management · Reporting System",
+    description:
+      "Implemented an enterprise portfolio management and automated reporting system fully integrated with Regeneron's financial and operational platforms — eliminating manual reporting across 50+ active programs.",
+    tags: ["Portfolio Management", "Reporting System", "SAP Integration", "Oracle Financials"],
+    icons: [Database, BarChart2],
+    accent: "violet",
   },
 ];
 
